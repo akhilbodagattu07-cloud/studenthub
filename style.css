@@ -124,3 +124,46 @@ li {
     font-weight: bold;
     margin-bottom: 0;
 }
+.tasks-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.tasks-section h3 {
+    margin-top: 0;
+}
+
+#taskInput {
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+#addTaskButton {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1f2937;
+    color: white;
+    cursor: pointer;
+}
+
+#addTaskButton:hover {
+    background-color: #374151;
+}
+
+#taskList {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+#taskList li {
+    margin-bottom: 10px;
+}
+.completed {
+    text-decoration: line-through;
+    color: #9ca3af;
+}

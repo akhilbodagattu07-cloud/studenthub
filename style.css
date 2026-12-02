@@ -167,3 +167,33 @@ li {
     text-decoration: line-through;
     color: #9ca3af;
 }
+.subjects-section {
+    margin-top: 25px;
+}
+
+.subjects-section h3 {
+    margin-bottom: 15px;
+}
+
+.subject-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.subject-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.subject-card h4 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.subject-card p {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 0;
+}

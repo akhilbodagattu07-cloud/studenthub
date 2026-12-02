@@ -22,3 +22,6 @@ addTaskButton.addEventListener("click", function () {
     taskInput.value = "";
 
 });
+function openSubject(subjectName) {
+    alert("You selected " + subjectName);
+}

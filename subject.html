@@ -16,18 +16,45 @@
 
         <h1 id="subjectTitle">Subject</h1>
 
-        <p>Welcome to your subject page.</p>
+      <p>Welcome to your subject page.</p>
+
+<div class="subject-progress">
+
+    <h3>Study Progress</h3>
+
+    <div class="progress-bar">
+        <div class="progress-fill"></div>
+    </div>
+
+    <p id="progressText">70% completed</p>
+
+</div>
 
         <a href="index.html">← Back to Dashboard</a>
 
     </div>
 
     <script>
-        const subject = new URLSearchParams(window.location.search).get("subject");
+     const subject = new URLSearchParams(window.location.search).get("subject");
 
-        if (subject) {
-            document.getElementById("subjectTitle").textContent = subject;
-        }
+const progress = {
+    "DBMS": 70,
+    "COA": 40,
+    "OOPS": 90,
+    "Discrete Maths": 60
+};
+
+if (subject) {
+    document.getElementById("subjectTitle").textContent = subject;
+
+    const percentage = progress[subject] || 0;
+
+    document.getElementById("progressText").textContent =
+        percentage + "% completed";
+
+    document.querySelector(".progress-fill").style.width =
+        percentage + "%";
+}
     </script>
 
 </body>
